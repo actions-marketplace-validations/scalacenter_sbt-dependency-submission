@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@octokit/webhooks-types": "^7.6.1",
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.6.12",
     "@vercel/ncc": "^0.45.1",
     "eslint": "10.17.0",
     "eslint-plugin-github": "6.1.2",
